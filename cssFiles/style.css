@@ -1,0 +1,252 @@
+@import url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css');
+
+:root {
+  --primary: #0d6efd;
+  --primary-dark: #084298;
+  --accent: #198754;
+  --bg-light: #ffffff;
+  --text-dark: #212529;
+  --soft-shadow: 0 4px 12px rgba(0,0,0,0.07);
+}
+
+/* تنظیمات کلی */
+body {
+  background: var(--bg-light);
+  color: var(--text-dark);
+  font-family: "Vazirmatn", sans-serif;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+  line-height: 1.9;
+}
+
+/* هدر صفحات */
+.header,
+.primary-header {
+  background: var(--primary);
+  color: white;
+  padding: 2.8rem 1rem;
+  text-align: center;
+  border-bottom: 4px solid var(--primary-dark);
+  box-shadow: var(--soft-shadow);
+}
+
+/* کانتینر استاندارد */
+.container {
+  margin-top: 20px;
+}
+
+/* کاردهای سه‌تایی صفحه اصلی */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.col-sm-3 {
+  width: calc(25% - 15px);
+  min-width: 250px;
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: var(--soft-shadow);
+  transition: 0.25s;
+  text-align: center;
+}
+
+.col-sm-3:hover {
+  transform: translateY(-4px);
+  background-color: rgba(13,110,253,0.06);
+}
+
+/* متن‌ها */
+h1, h3 {
+  font-weight: bold;
+}
+
+p {
+  font-weight: 500;
+  color: #555;
+}
+
+a {
+  color: var(--primary);
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: var(--primary-dark);
+}
+
+/* منوی کناری */
+aside {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.asideItem {
+  background: #f8f9fa;
+  padding: 14px;
+  border-radius: 12px;
+  transition: 0.3s;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.asideItem:hover {
+  background: var(--primary);
+  color: white;
+}
+
+/* تضمین می‌کنیم که لینک درون asideItem:hover رنگش سفید بماند */
+.asideItem:hover a {
+  color: white !important;
+}
+
+.asideItem.title {
+  background: var(--primary-dark);
+  color: white;
+  text-align: center;
+  font-size: 1.15rem;
+  margin-bottom: 10px;
+}
+
+/* --- استایل دکمه‌های فعال (Enabled) --- */
+.asideItem.enabled-button {
+  background: var(--accent); /* استفاده از رنگ ثانویه/اکسنت برای تمایز */
+  box-shadow: 0 4px 8px rgba(25, 135, 84, 0.3); /* سایه واضح‌تر */
+  border: 1px solid var(--accent);
+  transform: scale(1.02); /* کمی بزرگتر شدن برای تاکید */
+}
+
+/* لینک‌های داخل دکمه فعال باید سفید و بدون آندرلاین باشند */
+.asideItem.enabled-button a {
+  color: white;
+  text-decoration: none;
+}
+
+/* از بین بردن حالت hover پیش‌فرض برای دکمه‌های فعال شده */
+.asideItem.enabled-button:hover {
+  background: #157347; /* کمی تیره‌تر از accent برای hover */
+  transform: scale(1.03);
+  box-shadow: 0 6px 10px rgba(25, 135, 84, 0.4);
+}
+/* ----------------------------------- */
+
+
+/* فوتر */
+footer {
+  background: var(--primary-dark);
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  margin-top: 3rem;
+  box-shadow: 0 -3px 6px rgba(0,0,0,0.1);
+}
+
+/* ------------------------------ */
+/* 🔹 استایل‌های مخصوص Contact Us */
+/* ------------------------------ */
+
+.contact-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: var(--soft-shadow);
+  border-right: 4px solid var(--primary);
+}
+
+.contact-row img {
+  width: 55px;
+}
+
+.contact-row h5 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.contact-row p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* آیکون راست/چپ */
+.contact-row.reverse {
+  flex-direction: row-reverse;
+  border-right: none;
+  border-left: 4px solid var(--primary);
+}
+
+/* ------------------------------ */
+/* 🔹 استایل‌های فُرم قراردادها */
+/* ------------------------------ */
+
+.form-box {
+  background: #f9f9f9;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #e7e7e7;
+  box-shadow: var(--soft-shadow);
+}
+
+.form-box h5 {
+  color: var(--primary-dark);
+  font-weight: bold;
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 6px;
+  margin-bottom: 18px;
+}
+
+.form-control,
+.form-select,
+textarea {
+  border-radius: 10px !important;
+}
+
+/* دکمه اصلی */
+.btn-primary {
+  background-color: var(--primary);
+  border: none;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+}
+
+/* مودال خروج */
+.modal-content {
+  border-radius: 15px;
+  box-shadow: var(--soft-shadow);
+}
+
+/* ------------------------------ */
+/* 🔹 واکنش‌گرایی */
+/* ------------------------------ */
+
+@media (max-width: 768px) {
+  .col-sm-3 {
+    width: 100%;
+  }
+
+  .contact-row,
+  .contact-row.reverse {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 576px) {
+  .primary-header {
+    padding: 2rem 1rem;
+  }
+
+  .contact-row img {
+    width: 45px;
+  }
+}
